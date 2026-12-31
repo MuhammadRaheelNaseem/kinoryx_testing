@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinoryx-frames"
+version = "0.2.0"
+description = "FFmpeg frame extraction with near-duplicate removal for vision-model pipelines."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Muhammad Raheel" }]
+keywords = ["ffmpeg", "video", "frames", "deduplication", "vlm"]
+dependencies = ["Pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+kinoryx-frames = "kinoryx_frames.cli:main"
+
+[project.urls]
+Repository = "https://github.com/MuhammadRaheelNaseem/kinoryx_testing"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
